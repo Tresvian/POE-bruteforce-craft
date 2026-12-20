@@ -1,0 +1,1154 @@
+{
+  "Essence of Abrasion": {
+    "Bows": "LocalAddedPhysicalDamage5",
+    "Crossbows": "LocalAddedPhysicalDamageTwoHand5",
+    "Daggers": "LocalAddedPhysicalDamage5",
+    "Flails": "LocalAddedPhysicalDamage5",
+    "One Hand Axes": "LocalAddedPhysicalDamage5",
+    "One Hand Maces": "LocalAddedPhysicalDamage5",
+    "One Hand Swords": "LocalAddedPhysicalDamage5",
+    "Quarterstaves": "LocalAddedPhysicalDamageTwoHand5",
+    "Spears": "LocalAddedPhysicalDamage5",
+    "Talismans": "LocalAddedPhysicalDamageTwoHand5",
+    "Traps": "LocalAddedPhysicalDamageTwoHand5",
+    "Two Hand Axes": "LocalAddedPhysicalDamageTwoHand5",
+    "Two Hand Maces": "LocalAddedPhysicalDamageTwoHand5",
+    "Two Hand Swords": "LocalAddedPhysicalDamageTwoHand5"
+  },
+  "Essence of Alacrity": {
+    "Foci": "IncreasedCastSpeed3",
+    "Staves": "IncreasedCastSpeedTwoHand3",
+    "Wands": "IncreasedCastSpeed3"
+  },
+  "Essence of Battle": {
+    "Bows": "LocalIncreasedAccuracy5",
+    "Crossbows": "LocalIncreasedAccuracy5",
+    "Daggers": "LocalIncreasedAccuracy5",
+    "Flails": "LocalIncreasedAccuracy5",
+    "One Hand Axes": "LocalIncreasedAccuracy5",
+    "One Hand Maces": "LocalIncreasedAccuracy5",
+    "One Hand Swords": "LocalIncreasedAccuracy5",
+    "Quarterstaves": "LocalIncreasedAccuracy5",
+    "Spears": "LocalIncreasedAccuracy5",
+    "Talismans": "LocalIncreasedAccuracy5",
+    "Two Hand Axes": "LocalIncreasedAccuracy5",
+    "Two Hand Maces": "LocalIncreasedAccuracy5",
+    "Two Hand Swords": "LocalIncreasedAccuracy5"
+  },
+  "Essence of Command": {
+    "Sceptres": "NearbyAlliesAllDamage4"
+  },
+  "Essence of Electricity": {
+    "Bows": "LocalAddedLightningDamage5",
+    "Crossbows": "LocalAddedLightningDamageTwoHand5",
+    "Daggers": "LocalAddedLightningDamage5",
+    "Flails": "LocalAddedLightningDamage5",
+    "One Hand Axes": "LocalAddedLightningDamage5",
+    "One Hand Maces": "LocalAddedLightningDamage5",
+    "One Hand Swords": "LocalAddedLightningDamage5",
+    "Quarterstaves": "LocalAddedLightningDamageTwoHand5",
+    "Spears": "LocalAddedLightningDamage5",
+    "Talismans": "LocalAddedLightningDamageTwoHand5",
+    "Traps": "LocalAddedLightningDamageTwoHand5",
+    "Two Hand Axes": "LocalAddedLightningDamageTwoHand5",
+    "Two Hand Maces": "LocalAddedLightningDamageTwoHand5",
+    "Two Hand Swords": "LocalAddedLightningDamageTwoHand5"
+  },
+  "Essence of Enhancement": {
+    "Body Armours": [
+      "LocalIncreasedArmourAndEnergyShield4",
+      "LocalIncreasedArmourAndEvasion4",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield4",
+      "LocalIncreasedEnergyShieldPercent4",
+      "LocalIncreasedEvasionAndEnergyShield4",
+      "LocalIncreasedEvasionRatingPercent4",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent4"
+    ],
+    "Boots": [
+      "LocalIncreasedArmourAndEnergyShield4",
+      "LocalIncreasedArmourAndEvasion4",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield4",
+      "LocalIncreasedEnergyShieldPercent4",
+      "LocalIncreasedEvasionAndEnergyShield4",
+      "LocalIncreasedEvasionRatingPercent4",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent4"
+    ],
+    "Bucklers": "LocalIncreasedEvasionRatingPercent4",
+    "Crest Shields": "LocalIncreasedArmourAndEnergyShield4",
+    "Foci": "LocalIncreasedEnergyShieldPercent4",
+    "Gloves": [
+      "LocalIncreasedArmourAndEnergyShield4",
+      "LocalIncreasedArmourAndEvasion4",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield4",
+      "LocalIncreasedEnergyShieldPercent4",
+      "LocalIncreasedEvasionAndEnergyShield4",
+      "LocalIncreasedEvasionRatingPercent4",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent4"
+    ],
+    "Helmets": [
+      "LocalIncreasedArmourAndEnergyShield4",
+      "LocalIncreasedArmourAndEvasion4",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield4",
+      "LocalIncreasedEnergyShieldPercent4",
+      "LocalIncreasedEvasionAndEnergyShield4",
+      "LocalIncreasedEvasionRatingPercent4",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent4"
+    ],
+    "Targes": "LocalIncreasedArmourAndEvasion4",
+    "Tower Shields": "LocalIncreasedPhysicalDamageReductionRatingPercent4"
+  },
+  "Essence of Flames": {
+    "Bows": "LocalAddedFireDamage5",
+    "Crossbows": "LocalAddedFireDamageTwoHand5",
+    "Daggers": "LocalAddedFireDamage5",
+    "Flails": "LocalAddedFireDamage5",
+    "One Hand Axes": "LocalAddedFireDamage5",
+    "One Hand Maces": "LocalAddedFireDamage5",
+    "One Hand Swords": "LocalAddedFireDamage5",
+    "Quarterstaves": "LocalAddedFireDamageTwoHand5",
+    "Spears": "LocalAddedFireDamage5",
+    "Talismans": "LocalAddedFireDamageTwoHand5",
+    "Traps": "LocalAddedFireDamageTwoHand5",
+    "Two Hand Axes": "LocalAddedFireDamageTwoHand5",
+    "Two Hand Maces": "LocalAddedFireDamageTwoHand5",
+    "Two Hand Swords": "LocalAddedFireDamageTwoHand5"
+  },
+  "Essence of Grounding": {
+    "Amulets": "LightningResist4",
+    "Belts": "LightningResist4",
+    "Body Armours": "LightningResist4",
+    "Boots": "LightningResist4",
+    "Bucklers": "LightningResist4",
+    "Crest Shields": "LightningResist4",
+    "Foci": "LightningResist4",
+    "Gloves": "LightningResist4",
+    "Helmets": "LightningResist4",
+    "Rings": "LightningResist4",
+    "Targes": "LightningResist4",
+    "Tower Shields": "LightningResist4"
+  },
+  "Essence of Haste": {
+    "Bows": "LocalIncreasedAttackSpeed3",
+    "Crossbows": "LocalIncreasedAttackSpeed3",
+    "Daggers": "LocalIncreasedAttackSpeed5",
+    "Flails": "LocalIncreasedAttackSpeed5",
+    "One Hand Axes": "LocalIncreasedAttackSpeed5",
+    "One Hand Maces": "LocalIncreasedAttackSpeed5",
+    "One Hand Swords": "LocalIncreasedAttackSpeed5",
+    "Quarterstaves": "LocalIncreasedAttackSpeed5",
+    "Spears": "LocalIncreasedAttackSpeed5",
+    "Talismans": "LocalIncreasedAttackSpeed5",
+    "Traps": "LocalIncreasedAttackSpeed3",
+    "Two Hand Axes": "LocalIncreasedAttackSpeed5",
+    "Two Hand Maces": "LocalIncreasedAttackSpeed5",
+    "Two Hand Swords": "LocalIncreasedAttackSpeed5"
+  },
+  "Essence of Ice": {
+    "Bows": "LocalAddedColdDamage5",
+    "Crossbows": "LocalAddedColdDamageTwoHand5",
+    "Daggers": "LocalAddedColdDamage5",
+    "Flails": "LocalAddedColdDamage5",
+    "One Hand Axes": "LocalAddedColdDamage5",
+    "One Hand Maces": "LocalAddedColdDamage5",
+    "One Hand Swords": "LocalAddedColdDamage5",
+    "Quarterstaves": "LocalAddedColdDamageTwoHand5",
+    "Spears": "LocalAddedColdDamage5",
+    "Talismans": "LocalAddedColdDamageTwoHand5",
+    "Traps": "LocalAddedColdDamageTwoHand5",
+    "Two Hand Axes": "LocalAddedColdDamageTwoHand5",
+    "Two Hand Maces": "LocalAddedColdDamageTwoHand5",
+    "Two Hand Swords": "LocalAddedColdDamageTwoHand5"
+  },
+  "Essence of Insulation": {
+    "Amulets": "FireResist4",
+    "Belts": "FireResist4",
+    "Body Armours": "FireResist4",
+    "Boots": "FireResist4",
+    "Bucklers": "FireResist4",
+    "Crest Shields": "FireResist4",
+    "Foci": "FireResist4",
+    "Gloves": "FireResist4",
+    "Helmets": "FireResist4",
+    "Rings": "FireResist4",
+    "Targes": "FireResist4",
+    "Tower Shields": "FireResist4"
+  },
+  "Essence of Opulence": {
+    "Amulets": "ItemFoundRarityIncrease2",
+    "Boots": "ItemFoundRarityIncrease2",
+    "Gloves": "ItemFoundRarityIncrease2",
+    "Helmets": "ItemFoundRarityIncrease2",
+    "Rings": "ItemFoundRarityIncrease2"
+  },
+  "Essence of Ruin": {
+    "Amulets": "ChaosResist2",
+    "Belts": "ChaosResist2",
+    "Body Armours": "ChaosResist2",
+    "Boots": "ChaosResist2",
+    "Bucklers": "ChaosResist2",
+    "Crest Shields": "ChaosResist2",
+    "Foci": "ChaosResist2",
+    "Gloves": "ChaosResist2",
+    "Helmets": "ChaosResist2",
+    "Rings": "ChaosResist2",
+    "Targes": "ChaosResist2",
+    "Tower Shields": "ChaosResist2"
+  },
+  "Essence of Seeking": {
+    "Bows": "LocalIncreasedCriticalStrikeChance3",
+    "Crossbows": "LocalIncreasedCriticalStrikeChance3",
+    "Daggers": "LocalIncreasedCriticalStrikeChance3",
+    "Flails": "LocalIncreasedCriticalStrikeChance3",
+    "Foci": "SpellCriticalStrikeChance3",
+    "One Hand Axes": "LocalIncreasedCriticalStrikeChance3",
+    "One Hand Maces": "LocalIncreasedCriticalStrikeChance3",
+    "One Hand Swords": "LocalIncreasedCriticalStrikeChance3",
+    "Quarterstaves": "LocalIncreasedCriticalStrikeChance3",
+    "Spears": "LocalIncreasedCriticalStrikeChance3",
+    "Staves": "SpellCriticalStrikeChanceTwoHand3",
+    "Talismans": "LocalIncreasedCriticalStrikeChance3",
+    "Two Hand Axes": "LocalIncreasedCriticalStrikeChance3",
+    "Two Hand Maces": "LocalIncreasedCriticalStrikeChance3",
+    "Two Hand Swords": "LocalIncreasedCriticalStrikeChance3",
+    "Wands": "SpellCriticalStrikeChance3"
+  },
+  "Essence of Sorcery": {
+    "Foci": "MoreSpellDamageOnFocus3",
+    "Staves": "MoreSpellDamageOnTwoHandWeapon4",
+    "Wands": "MoreSpellDamageOnWeapon4"
+  },
+  "Essence of Thawing": {
+    "Amulets": "ColdResist4",
+    "Belts": "ColdResist4",
+    "Body Armours": "ColdResist4",
+    "Boots": "ColdResist4",
+    "Bucklers": "ColdResist4",
+    "Crest Shields": "ColdResist4",
+    "Foci": "ColdResist4",
+    "Gloves": "ColdResist4",
+    "Helmets": "ColdResist4",
+    "Rings": "ColdResist4",
+    "Targes": "ColdResist4",
+    "Tower Shields": "ColdResist4"
+  },
+  "Essence of the Body": {
+    "Amulets": "IncreasedLife6",
+    "Belts": "IncreasedLife7",
+    "Body Armours": "IncreasedLife7",
+    "Boots": "IncreasedLife6",
+    "Bucklers": "IncreasedLife7",
+    "Crest Shields": "IncreasedLife7",
+    "Gloves": "IncreasedLife6",
+    "Helmets": "IncreasedLife7",
+    "Rings": "IncreasedLife6",
+    "Targes": "IncreasedLife7",
+    "Tower Shields": "IncreasedLife7"
+  },
+  "Essence of the Infinite": {
+    "Amulets": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Belts": "Strength4",
+    "Body Armours": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Boots": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Bows": "Dexterity4",
+    "Bucklers": "Dexterity4",
+    "Crest Shields": [
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Crossbows": [
+      "Dexterity4",
+      "Strength4"
+    ],
+    "Daggers": [
+      "Dexterity4",
+      "Intelligence4"
+    ],
+    "Flails": [
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Foci": "Intelligence4",
+    "Gloves": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Helmets": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "One Hand Axes": "Strength4",
+    "One Hand Maces": "Strength4",
+    "One Hand Swords": [
+      "Dexterity4",
+      "Strength4"
+    ],
+    "Quarterstaves": [
+      "Dexterity4",
+      "Intelligence4"
+    ],
+    "Quivers": "Dexterity4",
+    "Rings": [
+      "Dexterity4",
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Sceptres": [
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Spears": [
+      "Dexterity4",
+      "Strength4"
+    ],
+    "Staves": "Intelligence4",
+    "Talismans": [
+      "Intelligence4",
+      "Strength4"
+    ],
+    "Targes": [
+      "Dexterity4",
+      "Strength4"
+    ],
+    "Tower Shields": "Strength4",
+    "Two Hand Axes": "Strength4",
+    "Two Hand Maces": "Strength4",
+    "Two Hand Swords": [
+      "Dexterity4",
+      "Strength4"
+    ],
+    "Wands": "Intelligence4"
+  },
+  "Essence of the Mind": {
+    "Amulets": "IncreasedMana7",
+    "Belts": "IncreasedMana6",
+    "Boots": "IncreasedMana6",
+    "Gloves": "IncreasedMana6",
+    "Helmets": "IncreasedMana6",
+    "Rings": "IncreasedMana7"
+  },
+  "Greater Essence of Abrasion": {
+    "Bows": "LocalAddedPhysicalDamage7",
+    "Crossbows": "LocalAddedPhysicalDamageTwoHand7",
+    "Daggers": "LocalAddedPhysicalDamage7",
+    "Flails": "LocalAddedPhysicalDamage7",
+    "One Hand Axes": "LocalAddedPhysicalDamage7",
+    "One Hand Maces": "LocalAddedPhysicalDamage7",
+    "One Hand Swords": "LocalAddedPhysicalDamage7",
+    "Quarterstaves": "LocalAddedPhysicalDamageTwoHand7",
+    "Spears": "LocalAddedPhysicalDamage7",
+    "Talismans": "LocalAddedPhysicalDamageTwoHand7",
+    "Traps": "LocalAddedPhysicalDamageTwoHand7",
+    "Two Hand Axes": "LocalAddedPhysicalDamageTwoHand7",
+    "Two Hand Maces": "LocalAddedPhysicalDamageTwoHand7",
+    "Two Hand Swords": "LocalAddedPhysicalDamageTwoHand7"
+  },
+  "Greater Essence of Alacrity": {
+    "Foci": "IncreasedCastSpeed5",
+    "Staves": "IncreasedCastSpeedTwoHand5",
+    "Wands": "IncreasedCastSpeed5"
+  },
+  "Greater Essence of Battle": {
+    "Gloves": "IncreasedAccuracy7",
+    "Quivers": "IncreasedAccuracy7"
+  },
+  "Greater Essence of Command": {
+    "Sceptres": "NearbyAlliesAllDamage6"
+  },
+  "Greater Essence of Electricity": {
+    "Bows": "LocalAddedLightningDamage7",
+    "Crossbows": "LocalAddedLightningDamageTwoHand7",
+    "Daggers": "LocalAddedLightningDamage7",
+    "Flails": "LocalAddedLightningDamage7",
+    "One Hand Axes": "LocalAddedLightningDamage7",
+    "One Hand Maces": "LocalAddedLightningDamage7",
+    "One Hand Swords": "LocalAddedLightningDamage7",
+    "Quarterstaves": "LocalAddedLightningDamageTwoHand7",
+    "Spears": "LocalAddedLightningDamage7",
+    "Talismans": "LocalAddedLightningDamageTwoHand7",
+    "Traps": "LocalAddedLightningDamageTwoHand7",
+    "Two Hand Axes": "LocalAddedLightningDamageTwoHand7",
+    "Two Hand Maces": "LocalAddedLightningDamageTwoHand7",
+    "Two Hand Swords": "LocalAddedLightningDamageTwoHand7"
+  },
+  "Greater Essence of Enhancement": {
+    "Body Armours": [
+      "LocalIncreasedArmourAndEnergyShield5",
+      "LocalIncreasedArmourAndEvasion5",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield5",
+      "LocalIncreasedEnergyShieldPercent5",
+      "LocalIncreasedEvasionAndEnergyShield5_",
+      "LocalIncreasedEvasionRatingPercent5",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent5"
+    ],
+    "Boots": [
+      "LocalIncreasedArmourAndEnergyShield5",
+      "LocalIncreasedArmourAndEvasion5",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield5",
+      "LocalIncreasedEnergyShieldPercent5",
+      "LocalIncreasedEvasionAndEnergyShield5_",
+      "LocalIncreasedEvasionRatingPercent5",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent5"
+    ],
+    "Bucklers": "LocalIncreasedEvasionRatingPercent5",
+    "Crest Shields": "LocalIncreasedArmourAndEnergyShield5",
+    "Foci": "LocalIncreasedEnergyShieldPercent5",
+    "Gloves": [
+      "LocalIncreasedArmourAndEnergyShield5",
+      "LocalIncreasedArmourAndEvasion5",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield5",
+      "LocalIncreasedEnergyShieldPercent5",
+      "LocalIncreasedEvasionAndEnergyShield5_",
+      "LocalIncreasedEvasionRatingPercent5",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent5"
+    ],
+    "Helmets": [
+      "LocalIncreasedArmourAndEnergyShield5",
+      "LocalIncreasedArmourAndEvasion5",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield5",
+      "LocalIncreasedEnergyShieldPercent5",
+      "LocalIncreasedEvasionAndEnergyShield5_",
+      "LocalIncreasedEvasionRatingPercent5",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent5"
+    ],
+    "Targes": "LocalIncreasedArmourAndEvasion5",
+    "Tower Shields": "LocalIncreasedPhysicalDamageReductionRatingPercent5"
+  },
+  "Greater Essence of Flames": {
+    "Bows": "LocalAddedFireDamage7",
+    "Crossbows": "LocalAddedFireDamageTwoHand7",
+    "Daggers": "LocalAddedFireDamage7",
+    "Flails": "LocalAddedFireDamage7",
+    "One Hand Axes": "LocalAddedFireDamage7",
+    "One Hand Maces": "LocalAddedFireDamage7",
+    "One Hand Swords": "LocalAddedFireDamage7",
+    "Quarterstaves": "LocalAddedFireDamageTwoHand7",
+    "Spears": "LocalAddedFireDamage7",
+    "Talismans": "LocalAddedFireDamageTwoHand7",
+    "Traps": "LocalAddedFireDamageTwoHand7",
+    "Two Hand Axes": "LocalAddedFireDamageTwoHand7",
+    "Two Hand Maces": "LocalAddedFireDamageTwoHand7",
+    "Two Hand Swords": "LocalAddedFireDamageTwoHand7"
+  },
+  "Greater Essence of Grounding": {
+    "Amulets": "LightningResist6",
+    "Belts": "LightningResist6",
+    "Body Armours": "LightningResist6",
+    "Boots": "LightningResist6",
+    "Bucklers": "LightningResist6",
+    "Crest Shields": "LightningResist6",
+    "Foci": "LightningResist6",
+    "Gloves": "LightningResist6",
+    "Helmets": "LightningResist6",
+    "Rings": "LightningResist6",
+    "Targes": "LightningResist6",
+    "Tower Shields": "LightningResist6"
+  },
+  "Greater Essence of Haste": {
+    "Bows": "LocalIncreasedAttackSpeed4",
+    "Crossbows": "LocalIncreasedAttackSpeed4",
+    "Daggers": "LocalIncreasedAttackSpeed7",
+    "Flails": "LocalIncreasedAttackSpeed7",
+    "One Hand Axes": "LocalIncreasedAttackSpeed7",
+    "One Hand Maces": "LocalIncreasedAttackSpeed7",
+    "One Hand Swords": "LocalIncreasedAttackSpeed7",
+    "Quarterstaves": "LocalIncreasedAttackSpeed7",
+    "Spears": "LocalIncreasedAttackSpeed7",
+    "Talismans": "LocalIncreasedAttackSpeed7",
+    "Traps": "LocalIncreasedAttackSpeed4",
+    "Two Hand Axes": "LocalIncreasedAttackSpeed7",
+    "Two Hand Maces": "LocalIncreasedAttackSpeed7",
+    "Two Hand Swords": "LocalIncreasedAttackSpeed7"
+  },
+  "Greater Essence of Ice": {
+    "Bows": "LocalAddedColdDamage7",
+    "Crossbows": "LocalAddedColdDamageTwoHand7",
+    "Daggers": "LocalAddedColdDamage7",
+    "Flails": "LocalAddedColdDamage7",
+    "One Hand Axes": "LocalAddedColdDamage7",
+    "One Hand Maces": "LocalAddedColdDamage7",
+    "One Hand Swords": "LocalAddedColdDamage7",
+    "Quarterstaves": "LocalAddedColdDamageTwoHand7",
+    "Spears": "LocalAddedColdDamage7",
+    "Talismans": "LocalAddedColdDamageTwoHand7",
+    "Traps": "LocalAddedColdDamageTwoHand7",
+    "Two Hand Axes": "LocalAddedColdDamageTwoHand7",
+    "Two Hand Maces": "LocalAddedColdDamageTwoHand7",
+    "Two Hand Swords": "LocalAddedColdDamageTwoHand7"
+  },
+  "Greater Essence of Insulation": {
+    "Amulets": "FireResist6",
+    "Belts": "FireResist6",
+    "Body Armours": "FireResist6",
+    "Boots": "FireResist6",
+    "Bucklers": "FireResist6",
+    "Crest Shields": "FireResist6",
+    "Foci": "FireResist6",
+    "Gloves": "FireResist6",
+    "Helmets": "FireResist6",
+    "Rings": "FireResist6",
+    "Targes": "FireResist6",
+    "Tower Shields": "FireResist6"
+  },
+  "Greater Essence of Opulence": {
+    "Amulets": "ItemFoundRarityIncrease3",
+    "Boots": "ItemFoundRarityIncrease3",
+    "Gloves": "ItemFoundRarityIncrease3",
+    "Helmets": "ItemFoundRarityIncrease3",
+    "Rings": "ItemFoundRarityIncrease3"
+  },
+  "Greater Essence of Ruin": {
+    "Amulets": "ChaosResist4",
+    "Belts": "ChaosResist4",
+    "Body Armours": "ChaosResist4",
+    "Boots": "ChaosResist4",
+    "Bucklers": "ChaosResist4",
+    "Crest Shields": "ChaosResist4",
+    "Foci": "ChaosResist4",
+    "Gloves": "ChaosResist4",
+    "Helmets": "ChaosResist4",
+    "Rings": "ChaosResist4",
+    "Targes": "ChaosResist4",
+    "Tower Shields": "ChaosResist4"
+  },
+  "Greater Essence of Seeking": {
+    "Bows": "LocalIncreasedCriticalStrikeChance4",
+    "Crossbows": "LocalIncreasedCriticalStrikeChance4",
+    "Daggers": "LocalIncreasedCriticalStrikeChance4",
+    "Flails": "LocalIncreasedCriticalStrikeChance4",
+    "Foci": "SpellCriticalStrikeChance4",
+    "One Hand Axes": "LocalIncreasedCriticalStrikeChance4",
+    "One Hand Maces": "LocalIncreasedCriticalStrikeChance4",
+    "One Hand Swords": "LocalIncreasedCriticalStrikeChance4",
+    "Quarterstaves": "LocalIncreasedCriticalStrikeChance4",
+    "Spears": "LocalIncreasedCriticalStrikeChance4",
+    "Staves": "SpellCriticalStrikeChanceTwoHand4",
+    "Talismans": "LocalIncreasedCriticalStrikeChance4",
+    "Two Hand Axes": "LocalIncreasedCriticalStrikeChance4",
+    "Two Hand Maces": "LocalIncreasedCriticalStrikeChance4",
+    "Two Hand Swords": "LocalIncreasedCriticalStrikeChance4",
+    "Wands": "SpellCriticalStrikeChance4"
+  },
+  "Greater Essence of Sorcery": {
+    "Foci": "MoreSpellDamageOnFocus4",
+    "Staves": "MoreSpellDamageOnTwoHandWeapon6",
+    "Wands": "MoreSpellDamageOnWeapon6"
+  },
+  "Greater Essence of Thawing": {
+    "Amulets": "ColdResist6",
+    "Belts": "ColdResist6",
+    "Body Armours": "ColdResist6",
+    "Boots": "ColdResist6",
+    "Bucklers": "ColdResist6",
+    "Crest Shields": "ColdResist6",
+    "Foci": "ColdResist6",
+    "Gloves": "ColdResist6",
+    "Helmets": "ColdResist6",
+    "Rings": "ColdResist6",
+    "Targes": "ColdResist6",
+    "Tower Shields": "ColdResist6"
+  },
+  "Greater Essence of the Body": {
+    "Amulets": "IncreasedLife7",
+    "Belts": "IncreasedLife8",
+    "Body Armours": "IncreasedLife8",
+    "Boots": "IncreasedLife7",
+    "Bucklers": "IncreasedLife8",
+    "Crest Shields": "IncreasedLife8",
+    "Gloves": "IncreasedLife7",
+    "Helmets": "IncreasedLife8",
+    "Targes": "IncreasedLife8",
+    "Tower Shields": "IncreasedLife8"
+  },
+  "Greater Essence of the Infinite": {
+    "Amulets": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Belts": "Strength6",
+    "Body Armours": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Boots": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Bows": "Dexterity6",
+    "Bucklers": "Dexterity6",
+    "Crest Shields": [
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Crossbows": [
+      "Dexterity6",
+      "Strength6"
+    ],
+    "Daggers": [
+      "Dexterity6",
+      "Intelligence6"
+    ],
+    "Flails": [
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Foci": "Intelligence6",
+    "Gloves": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Helmets": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "One Hand Axes": "Strength6",
+    "One Hand Maces": "Strength6",
+    "One Hand Swords": [
+      "Dexterity6",
+      "Strength6"
+    ],
+    "Quarterstaves": [
+      "Dexterity6",
+      "Intelligence6"
+    ],
+    "Quivers": "Dexterity6",
+    "Rings": [
+      "Dexterity6",
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Sceptres": [
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Spears": [
+      "Dexterity6",
+      "Strength6"
+    ],
+    "Staves": "Intelligence6",
+    "Talismans": [
+      "Intelligence6",
+      "Strength6"
+    ],
+    "Targes": [
+      "Dexterity6",
+      "Strength6"
+    ],
+    "Tower Shields": "Strength6",
+    "Two Hand Axes": "Strength6",
+    "Two Hand Maces": "Strength6",
+    "Two Hand Swords": [
+      "Dexterity6",
+      "Strength6"
+    ],
+    "Wands": "Intelligence6"
+  },
+  "Greater Essence of the Mind": {
+    "Amulets": "IncreasedMana8",
+    "Belts": "IncreasedMana7",
+    "Boots": "IncreasedMana7",
+    "Gloves": "IncreasedMana7",
+    "Helmets": "IncreasedMana7",
+    "Rings": "IncreasedMana8"
+  },
+  "Lesser Essence of Abrasion": {
+    "Bows": "LocalAddedPhysicalDamage2",
+    "Crossbows": "LocalAddedPhysicalDamageTwoHand2",
+    "Daggers": "LocalAddedPhysicalDamage2",
+    "Flails": "LocalAddedPhysicalDamage2",
+    "One Hand Axes": "LocalAddedPhysicalDamage2",
+    "One Hand Maces": "LocalAddedPhysicalDamage2",
+    "One Hand Swords": "LocalAddedPhysicalDamage2",
+    "Quarterstaves": "LocalAddedPhysicalDamageTwoHand2",
+    "Spears": "LocalAddedPhysicalDamage2",
+    "Talismans": "LocalAddedPhysicalDamageTwoHand2",
+    "Traps": "LocalAddedPhysicalDamageTwoHand2",
+    "Two Hand Axes": "LocalAddedPhysicalDamageTwoHand2",
+    "Two Hand Maces": "LocalAddedPhysicalDamageTwoHand2",
+    "Two Hand Swords": "LocalAddedPhysicalDamageTwoHand2"
+  },
+  "Lesser Essence of Alacrity": {
+    "Foci": "IncreasedCastSpeed2",
+    "Staves": "IncreasedCastSpeedTwoHand2",
+    "Wands": "IncreasedCastSpeed2"
+  },
+  "Lesser Essence of Battle": {
+    "Bows": "LocalIncreasedAccuracy3",
+    "Crossbows": "LocalIncreasedAccuracy3",
+    "Daggers": "LocalIncreasedAccuracy3",
+    "Flails": "LocalIncreasedAccuracy3",
+    "One Hand Axes": "LocalIncreasedAccuracy3",
+    "One Hand Maces": "LocalIncreasedAccuracy3",
+    "One Hand Swords": "LocalIncreasedAccuracy3",
+    "Quarterstaves": "LocalIncreasedAccuracy3",
+    "Spears": "LocalIncreasedAccuracy3",
+    "Talismans": "LocalIncreasedAccuracy3",
+    "Two Hand Axes": "LocalIncreasedAccuracy3",
+    "Two Hand Maces": "LocalIncreasedAccuracy3",
+    "Two Hand Swords": "LocalIncreasedAccuracy3"
+  },
+  "Lesser Essence of Command": {
+    "Sceptres": "NearbyAlliesAllDamage2"
+  },
+  "Lesser Essence of Electricity": {
+    "Bows": "LocalAddedLightningDamage2",
+    "Crossbows": "LocalAddedLightningDamageTwoHand2",
+    "Daggers": "LocalAddedLightningDamage2",
+    "Flails": "LocalAddedLightningDamage2",
+    "One Hand Axes": "LocalAddedLightningDamage2",
+    "One Hand Maces": "LocalAddedLightningDamage2",
+    "One Hand Swords": "LocalAddedLightningDamage2",
+    "Quarterstaves": "LocalAddedLightningDamageTwoHand2",
+    "Spears": "LocalAddedLightningDamage2",
+    "Talismans": "LocalAddedLightningDamageTwoHand2",
+    "Traps": "LocalAddedLightningDamageTwoHand2",
+    "Two Hand Axes": "LocalAddedLightningDamageTwoHand2",
+    "Two Hand Maces": "LocalAddedLightningDamageTwoHand2",
+    "Two Hand Swords": "LocalAddedLightningDamageTwoHand2"
+  },
+  "Lesser Essence of Enhancement": {
+    "Body Armours": [
+      "LocalIncreasedArmourAndEnergyShield2",
+      "LocalIncreasedArmourAndEvasion2",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield2",
+      "LocalIncreasedEnergyShieldPercent2",
+      "LocalIncreasedEvasionAndEnergyShield2",
+      "LocalIncreasedEvasionRatingPercent2",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent2"
+    ],
+    "Boots": [
+      "LocalIncreasedArmourAndEnergyShield2",
+      "LocalIncreasedArmourAndEvasion2",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield2",
+      "LocalIncreasedEnergyShieldPercent2",
+      "LocalIncreasedEvasionAndEnergyShield2",
+      "LocalIncreasedEvasionRatingPercent2",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent2"
+    ],
+    "Bucklers": "LocalIncreasedEvasionRatingPercent2",
+    "Crest Shields": "LocalIncreasedArmourAndEnergyShield2",
+    "Foci": "LocalIncreasedEnergyShieldPercent2",
+    "Gloves": [
+      "LocalIncreasedArmourAndEnergyShield2",
+      "LocalIncreasedArmourAndEvasion2",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield2",
+      "LocalIncreasedEnergyShieldPercent2",
+      "LocalIncreasedEvasionAndEnergyShield2",
+      "LocalIncreasedEvasionRatingPercent2",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent2"
+    ],
+    "Helmets": [
+      "LocalIncreasedArmourAndEnergyShield2",
+      "LocalIncreasedArmourAndEvasion2",
+      "LocalIncreasedArmourAndEvasionAndEnergyShield2",
+      "LocalIncreasedEnergyShieldPercent2",
+      "LocalIncreasedEvasionAndEnergyShield2",
+      "LocalIncreasedEvasionRatingPercent2",
+      "LocalIncreasedPhysicalDamageReductionRatingPercent2"
+    ],
+    "Targes": "LocalIncreasedArmourAndEvasion2",
+    "Tower Shields": "LocalIncreasedPhysicalDamageReductionRatingPercent2"
+  },
+  "Lesser Essence of Flames": {
+    "Bows": "LocalAddedFireDamage2",
+    "Crossbows": "LocalAddedFireDamageTwoHand2",
+    "Daggers": "LocalAddedFireDamage2",
+    "Flails": "LocalAddedFireDamage2",
+    "One Hand Axes": "LocalAddedFireDamage2",
+    "One Hand Maces": "LocalAddedFireDamage2",
+    "One Hand Swords": "LocalAddedFireDamage2",
+    "Quarterstaves": "LocalAddedFireDamageTwoHand2",
+    "Spears": "LocalAddedFireDamage2",
+    "Talismans": "LocalAddedFireDamageTwoHand2",
+    "Traps": "LocalAddedFireDamageTwoHand2",
+    "Two Hand Axes": "LocalAddedFireDamageTwoHand2",
+    "Two Hand Maces": "LocalAddedFireDamageTwoHand2",
+    "Two Hand Swords": "LocalAddedFireDamageTwoHand2"
+  },
+  "Lesser Essence of Grounding": {
+    "Amulets": "LightningResist2",
+    "Belts": "LightningResist2",
+    "Body Armours": "LightningResist2",
+    "Boots": "LightningResist2",
+    "Bucklers": "LightningResist2",
+    "Crest Shields": "LightningResist2",
+    "Foci": "LightningResist2",
+    "Gloves": "LightningResist2",
+    "Helmets": "LightningResist2",
+    "Rings": "LightningResist2",
+    "Targes": "LightningResist2",
+    "Tower Shields": "LightningResist2"
+  },
+  "Lesser Essence of Haste": {
+    "Bows": "LocalIncreasedAttackSpeed2",
+    "Crossbows": "LocalIncreasedAttackSpeed2",
+    "Daggers": "LocalIncreasedAttackSpeed3",
+    "Flails": "LocalIncreasedAttackSpeed3",
+    "One Hand Axes": "LocalIncreasedAttackSpeed3",
+    "One Hand Maces": "LocalIncreasedAttackSpeed3",
+    "One Hand Swords": "LocalIncreasedAttackSpeed3",
+    "Quarterstaves": "LocalIncreasedAttackSpeed3",
+    "Spears": "LocalIncreasedAttackSpeed3",
+    "Talismans": "LocalIncreasedAttackSpeed3",
+    "Traps": "LocalIncreasedAttackSpeed2",
+    "Two Hand Axes": "LocalIncreasedAttackSpeed3",
+    "Two Hand Maces": "LocalIncreasedAttackSpeed3",
+    "Two Hand Swords": "LocalIncreasedAttackSpeed3"
+  },
+  "Lesser Essence of Ice": {
+    "Bows": "LocalAddedColdDamage2",
+    "Crossbows": "LocalAddedColdDamageTwoHand2",
+    "Daggers": "LocalAddedColdDamage2",
+    "Flails": "LocalAddedColdDamage2",
+    "One Hand Axes": "LocalAddedColdDamage2",
+    "One Hand Maces": "LocalAddedColdDamage2",
+    "One Hand Swords": "LocalAddedColdDamage2",
+    "Quarterstaves": "LocalAddedColdDamageTwoHand2",
+    "Spears": "LocalAddedColdDamage2",
+    "Talismans": "LocalAddedColdDamageTwoHand2",
+    "Traps": "LocalAddedColdDamageTwoHand2",
+    "Two Hand Axes": "LocalAddedColdDamageTwoHand2",
+    "Two Hand Maces": "LocalAddedColdDamageTwoHand2",
+    "Two Hand Swords": "LocalAddedColdDamageTwoHand2"
+  },
+  "Lesser Essence of Insulation": {
+    "Amulets": "FireResist2",
+    "Belts": "FireResist2",
+    "Body Armours": "FireResist2",
+    "Boots": "FireResist2",
+    "Bucklers": "FireResist2",
+    "Crest Shields": "FireResist2",
+    "Foci": "FireResist2",
+    "Gloves": "FireResist2",
+    "Helmets": "FireResist2",
+    "Rings": "FireResist2",
+    "Targes": "FireResist2",
+    "Tower Shields": "FireResist2"
+  },
+  "Lesser Essence of Opulence": {
+    "Amulets": "ItemFoundRarityIncrease1",
+    "Boots": "ItemFoundRarityIncrease1",
+    "Gloves": "ItemFoundRarityIncrease1",
+    "Helmets": "ItemFoundRarityIncrease1",
+    "Rings": "ItemFoundRarityIncrease1"
+  },
+  "Lesser Essence of Ruin": {
+    "Amulets": "ChaosResist1",
+    "Belts": "ChaosResist1",
+    "Body Armours": "ChaosResist1",
+    "Boots": "ChaosResist1",
+    "Bucklers": "ChaosResist1",
+    "Crest Shields": "ChaosResist1",
+    "Foci": "ChaosResist1",
+    "Gloves": "ChaosResist1",
+    "Helmets": "ChaosResist1",
+    "Rings": "ChaosResist1",
+    "Targes": "ChaosResist1",
+    "Tower Shields": "ChaosResist1"
+  },
+  "Lesser Essence of Seeking": {
+    "Bows": "LocalIncreasedCriticalStrikeChance2",
+    "Crossbows": "LocalIncreasedCriticalStrikeChance2",
+    "Daggers": "LocalIncreasedCriticalStrikeChance2",
+    "Flails": "LocalIncreasedCriticalStrikeChance2",
+    "Foci": "SpellCriticalStrikeChance2",
+    "One Hand Axes": "LocalIncreasedCriticalStrikeChance2",
+    "One Hand Maces": "LocalIncreasedCriticalStrikeChance2",
+    "One Hand Swords": "LocalIncreasedCriticalStrikeChance2",
+    "Quarterstaves": "LocalIncreasedCriticalStrikeChance2",
+    "Spears": "LocalIncreasedCriticalStrikeChance2",
+    "Staves": "SpellCriticalStrikeChanceTwoHand2",
+    "Talismans": "LocalIncreasedCriticalStrikeChance2",
+    "Two Hand Axes": "LocalIncreasedCriticalStrikeChance2",
+    "Two Hand Maces": "LocalIncreasedCriticalStrikeChance2",
+    "Two Hand Swords": "LocalIncreasedCriticalStrikeChance2",
+    "Wands": "SpellCriticalStrikeChance2"
+  },
+  "Lesser Essence of Sorcery": {
+    "Foci": "MoreSpellDamageOnFocus2",
+    "Staves": "MoreSpellDamageOnTwoHandWeapon2",
+    "Wands": "MoreSpellDamageOnWeapon2"
+  },
+  "Lesser Essence of Thawing": {
+    "Amulets": "ColdResist2",
+    "Belts": "ColdResist2",
+    "Body Armours": "ColdResist2",
+    "Boots": "ColdResist2",
+    "Bucklers": "ColdResist2",
+    "Crest Shields": "ColdResist2",
+    "Foci": "ColdResist2",
+    "Gloves": "ColdResist2",
+    "Helmets": "ColdResist2",
+    "Rings": "ColdResist2",
+    "Targes": "ColdResist2",
+    "Tower Shields": "ColdResist2"
+  },
+  "Lesser Essence of the Body": {
+    "Amulets": "IncreasedLife2",
+    "Belts": "IncreasedLife3",
+    "Body Armours": "IncreasedLife3",
+    "Boots": "IncreasedLife3",
+    "Bucklers": "IncreasedLife3",
+    "Crest Shields": "IncreasedLife3",
+    "Gloves": "IncreasedLife3",
+    "Helmets": "IncreasedLife3",
+    "Rings": "IncreasedLife2",
+    "Targes": "IncreasedLife3",
+    "Tower Shields": "IncreasedLife3"
+  },
+  "Lesser Essence of the Infinite": {
+    "Amulets": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Belts": "Strength2",
+    "Body Armours": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Boots": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Bows": "Dexterity2",
+    "Bucklers": "Dexterity2",
+    "Crest Shields": [
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Crossbows": [
+      "Dexterity2",
+      "Strength2"
+    ],
+    "Daggers": [
+      "Dexterity2",
+      "Intelligence2"
+    ],
+    "Flails": [
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Foci": "Intelligence2",
+    "Gloves": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Helmets": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "One Hand Axes": "Strength2",
+    "One Hand Maces": "Strength2",
+    "One Hand Swords": [
+      "Dexterity2",
+      "Strength2"
+    ],
+    "Quarterstaves": [
+      "Dexterity2",
+      "Intelligence2"
+    ],
+    "Quivers": "Dexterity2",
+    "Rings": [
+      "Dexterity2",
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Sceptres": [
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Spears": [
+      "Dexterity2",
+      "Strength2"
+    ],
+    "Staves": "Intelligence2",
+    "Talismans": [
+      "Intelligence2",
+      "Strength2"
+    ],
+    "Targes": [
+      "Dexterity2",
+      "Strength2"
+    ],
+    "Tower Shields": "Strength2",
+    "Two Hand Axes": "Strength2",
+    "Two Hand Maces": "Strength2",
+    "Two Hand Swords": [
+      "Dexterity2",
+      "Strength2"
+    ],
+    "Wands": "Intelligence2"
+  },
+  "Lesser Essence of the Mind": {
+    "Amulets": "IncreasedMana3",
+    "Belts": "IncreasedMana3",
+    "Boots": "IncreasedMana3",
+    "Gloves": "IncreasedMana3",
+    "Helmets": "IncreasedMana3",
+    "Rings": "IncreasedMana3"
+  },
+  "Perfect Essence of Abrasion": {
+    "Bows": "EssenceDamageasExtraPhysical1",
+    "Crossbows": "EssenceDamageasExtraPhysical2H",
+    "Daggers": "EssenceDamageasExtraPhysical1",
+    "Flails": "EssenceDamageasExtraPhysical1",
+    "One Hand Axes": "EssenceDamageasExtraPhysical1",
+    "One Hand Maces": "EssenceDamageasExtraPhysical1",
+    "One Hand Swords": "EssenceDamageasExtraPhysical1",
+    "Quarterstaves": "EssenceDamageasExtraPhysical2H",
+    "Spears": "EssenceDamageasExtraPhysical1",
+    "Talismans": "EssenceDamageasExtraPhysical2H",
+    "Traps": "EssenceDamageasExtraPhysical2H",
+    "Two Hand Axes": "EssenceDamageasExtraPhysical2H",
+    "Two Hand Maces": "EssenceDamageasExtraPhysical2H",
+    "Two Hand Swords": "EssenceDamageasExtraPhysical2H"
+  },
+  "Perfect Essence of Alacrity": {
+    "Foci": "EssenceManaCostReduction",
+    "Staves": "EssenceManaCostReduction2H",
+    "Wands": "EssenceManaCostReduction"
+  },
+  "Perfect Essence of Battle": {
+    "Bows": "EssenceAttackSkillLevel1H1",
+    "Crossbows": "EssenceAttackSkillLevel2H1",
+    "Daggers": "EssenceAttackSkillLevel1H1",
+    "Flails": "EssenceAttackSkillLevel1H1",
+    "One Hand Axes": "EssenceAttackSkillLevel1H1",
+    "One Hand Maces": "EssenceAttackSkillLevel1H1",
+    "One Hand Swords": "EssenceAttackSkillLevel1H1",
+    "Quarterstaves": "EssenceAttackSkillLevel2H1",
+    "Spears": "EssenceAttackSkillLevel1H1",
+    "Talismans": "EssenceAttackSkillLevel2H1",
+    "Traps": "EssenceAttackSkillLevel2H1",
+    "Two Hand Axes": "EssenceAttackSkillLevel2H1",
+    "Two Hand Maces": "EssenceAttackSkillLevel2H1",
+    "Two Hand Swords": "EssenceAttackSkillLevel2H1"
+  },
+  "Perfect Essence of Command": {
+    "Sceptres": "EssenceAuraEffect1"
+  },
+  "Perfect Essence of Electricity": {
+    "Bows": "EssenceDamageasExtraLightning1",
+    "Crossbows": "EssenceDamageasExtraLightning2H",
+    "Daggers": "EssenceDamageasExtraLightning1",
+    "Flails": "EssenceDamageasExtraLightning1",
+    "One Hand Axes": "EssenceDamageasExtraLightning1",
+    "One Hand Maces": "EssenceDamageasExtraLightning1",
+    "One Hand Swords": "EssenceDamageasExtraLightning1",
+    "Quarterstaves": "EssenceDamageasExtraLightning2H",
+    "Spears": "EssenceDamageasExtraLightning1",
+    "Talismans": "EssenceDamageasExtraLightning2H",
+    "Traps": "EssenceDamageasExtraLightning2H",
+    "Two Hand Axes": "EssenceDamageasExtraLightning2H",
+    "Two Hand Maces": "EssenceDamageasExtraLightning2H",
+    "Two Hand Swords": "EssenceDamageasExtraLightning2H"
+  },
+  "Perfect Essence of Enhancement": {
+    "Amulets": "EssenceGlobalDefences1"
+  },
+  "Perfect Essence of Flames": {
+    "Bows": "EssenceDamageasExtraFire1",
+    "Crossbows": "EssenceDamageasExtraFire2H",
+    "Daggers": "EssenceDamageasExtraFire1",
+    "Flails": "EssenceDamageasExtraFire1",
+    "One Hand Axes": "EssenceDamageasExtraFire1",
+    "One Hand Maces": "EssenceDamageasExtraFire1",
+    "One Hand Swords": "EssenceDamageasExtraFire1",
+    "Quarterstaves": "EssenceDamageasExtraFire2H",
+    "Spears": "EssenceDamageasExtraFire1",
+    "Talismans": "EssenceDamageasExtraFire2H",
+    "Traps": "EssenceDamageasExtraFire2H",
+    "Two Hand Axes": "EssenceDamageasExtraFire2H",
+    "Two Hand Maces": "EssenceDamageasExtraFire2H",
+    "Two Hand Swords": "EssenceDamageasExtraFire2H"
+  },
+  "Perfect Essence of Grounding": {
+    "Gloves": "EssenceLightningRecoupLife1"
+  },
+  "Perfect Essence of Haste": {
+    "Bows": "EssenceOnslaughtonKill1",
+    "Crossbows": "EssenceOnslaughtonKill1",
+    "Daggers": "EssenceOnslaughtonKill1",
+    "Flails": "EssenceOnslaughtonKill1",
+    "One Hand Axes": "EssenceOnslaughtonKill1",
+    "One Hand Maces": "EssenceOnslaughtonKill1",
+    "One Hand Swords": "EssenceOnslaughtonKill1",
+    "Quarterstaves": "EssenceOnslaughtonKill1",
+    "Spears": "EssenceOnslaughtonKill1",
+    "Talismans": "EssenceOnslaughtonKill1",
+    "Two Hand Axes": "EssenceOnslaughtonKill1",
+    "Two Hand Maces": "EssenceOnslaughtonKill1",
+    "Two Hand Swords": "EssenceOnslaughtonKill1"
+  },
+  "Perfect Essence of Ice": {
+    "Bows": "EssenceDamageasExtraCold1",
+    "Crossbows": "EssenceDamageasExtraCold2H",
+    "Daggers": "EssenceDamageasExtraCold1",
+    "Flails": "EssenceDamageasExtraCold1",
+    "One Hand Axes": "EssenceDamageasExtraCold1",
+    "One Hand Maces": "EssenceDamageasExtraCold1",
+    "One Hand Swords": "EssenceDamageasExtraCold1",
+    "Quarterstaves": "EssenceDamageasExtraCold2H",
+    "Spears": "EssenceDamageasExtraCold1",
+    "Talismans": "EssenceDamageasExtraCold2H",
+    "Traps": "EssenceDamageasExtraCold2H",
+    "Two Hand Axes": "EssenceDamageasExtraCold2H",
+    "Two Hand Maces": "EssenceDamageasExtraCold2H",
+    "Two Hand Swords": "EssenceDamageasExtraCold2H"
+  },
+  "Perfect Essence of Insulation": {
+    "Belts": "EssenceFireRecoupLife1"
+  },
+  "Perfect Essence of Opulence": {
+    "Gloves": "EssenceGoldDropped1"
+  },
+  "Perfect Essence of Ruin": {
+    "Body Armours": "EssencePhysicalDamageTakenAsChaos1"
+  },
+  "Perfect Essence of Seeking": {
+    "Body Armours": "EssenceReducedCriticalDamageAgainstYou1"
+  },
+  "Perfect Essence of Sorcery": {
+    "Staves": "EssenceSpellSkillLevel2HPrefix1",
+    "Wands": "EssenceSpellSkillLevel1HPrefix1"
+  },
+  "Perfect Essence of Thawing": {
+    "Helmets": "EssenceColdRecoupLife1"
+  },
+  "Perfect Essence of the Body": {
+    "Body Armours": "EssenceIncreasedLifePercent1"
+  },
+  "Perfect Essence of the Infinite": {
+    "Amulets": [
+      "EssencePercentDexterity1",
+      "EssencePercentIntelligence1",
+      "EssencePercentStrength1"
+    ]
+  },
+  "Perfect Essence of the Mind": {
+    "Rings": "EssenceIncreasedManaPercent1"
+  }
+}

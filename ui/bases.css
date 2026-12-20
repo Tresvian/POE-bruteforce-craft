@@ -1,0 +1,41 @@
+#dialog:has(.basePicker){width:min(860px,96vw)}
+.basePicker{font-size:13px;display:flex;flex-direction:column;min-width:0}
+.basePicker #baseSearch{font-size:14px;min-height:38px;padding:8px 11px}
+.basePicker .bpFilters{margin:10px 0 6px}
+.basePicker .bpFilter{display:grid;grid-template-columns:84px minmax(0,1fr);align-items:start;padding:5px 0}
+.basePicker .bpFilter .label{padding-top:7px}
+.basePicker .bpFilter>div{display:flex;gap:5px;flex-wrap:wrap}
+.basePicker .bpFilter button{border:1px solid #40444b;border-radius:3px;background:#11151a;padding:5px 11px;min-height:30px;line-height:1.3}
+.basePicker .bpFilter button:hover{border-color:#a38050}
+.basePicker .bpFilter button[aria-pressed=true]{color:#f3cf94;background:#382e23;border-color:#967347}
+.basePicker .bpHeading{border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;padding:10px 15px 8px 0;color:var(--muted);font-size:12px}
+.basePicker .bpHeading span:last-child{margin-left:auto}
+.basePicker .bpResults{position:relative;overflow:auto;height:clamp(130px,calc(90dvh - 390px),360px);background:#10141a;border:1px solid var(--line);border-radius:4px;scrollbar-color:#655e54 #16191e;scrollbar-gutter:stable}
+.basePicker .bpResults button{width:100%;display:grid;grid-template-columns:5fr 4fr 34px;align-items:center;gap:10px;padding:7px 10px;text-align:left;border-bottom:1px solid #282d35;border-left:3px solid transparent;overflow-wrap:anywhere;color:var(--text)}
+.basePicker .bpResults button:last-child{border-bottom:none}
+.basePicker .bpResults button:hover{background:#222831}
+.basePicker .bpResults button:focus-visible{outline-offset:-2px}
+.basePicker .bpResults button[aria-pressed=true]{background:#342a20;color:#f6d79f;border-left-color:var(--gold)}
+.basePicker .bpResults button span:last-child{text-align:right;color:var(--gold);font-variant-numeric:tabular-nums}
+.basePicker .bpResults small,.basePicker .bpSelection small{font-size:12px}
+.basePicker .bpResults em{color:var(--green);font-size:11px;font-style:normal;margin-left:8px}
+.basePicker .bpResults p{padding:8px 12px;color:var(--muted)}
+.basePicker .bpFooter{display:flex;gap:10px;align-items:center;position:sticky;bottom:0;background:var(--panel);padding:12px 0 2px;flex-wrap:wrap}
+.basePicker .bpSelection{flex:1 1 220px;min-width:0;overflow-wrap:anywhere}
+.basePicker .bpSelection strong,.basePicker .bpSelection small{display:block}
+.basePicker .bpSelection strong{color:var(--gold);font-weight:500;font-size:14px}
+.basePicker .bpFooter button{min-width:92px}
+@media(max-width:650px){
+  .basePicker .bpFilter{grid-template-columns:1fr;gap:4px}
+  .basePicker .bpFilter .label{padding-top:0}
+  .basePicker .bpFilter button{padding:4px 7px;font-size:12px}
+  .basePicker .bpResults{height:clamp(160px,30dvh,280px)}
+  .basePicker .bpResults button{grid-template-columns:minmax(0,1fr) 32px;gap:1px 5px}
+  .basePicker .bpResults button small{grid-area:2 / 1}
+  .basePicker .bpResults button span:last-child{grid-area:1 / 2 / 3 / 3}
+  .basePicker .bpFooter{gap:6px;justify-content:flex-end}
+  .basePicker .bpSelection{flex-basis:100%}
+}
+@media(max-height:520px){
+  .basePicker .bpFooter{position:static}
+}
